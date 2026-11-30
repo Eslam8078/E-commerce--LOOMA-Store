@@ -176,7 +176,6 @@ async function seed() {
     { name: "Chiffon Blouse", cat: "Women", sub: "Blouses", price: 480, stock: 30, season: "all", images: [photo("photo-1566206091558-7f218b696731")], description: "A softly draped blouse that brings effortless polish to any look.", isNewArrival: true },
     { name: "High-Waist Straight Jeans", cat: "Women", sub: "Jeans", price: 690, stock: 35, season: "all", images: [photo("photo-1541099649105-f69ad21f3246")], description: "A flattering high-rise shape designed for repeat wear.", isBestSeller: true },
     { name: "Knit Cardigan", cat: "Women", sub: "Blouses", price: 590, stock: 28, season: "winter", images: [photo("photo-1434389677669-e08b4cac3105")], description: "A soft knit layer with a relaxed feel and timeless texture.", isNewArrival: true },
-    { name: "Elegant Embroidered Abaya", cat: "Women", sub: "Abayas", price: 1200, stock: 18, season: "all", images: [photo("photo-1590736969955-71cc94901144")], description: "A graceful modest layer finished with subtle embroidered detail.", isBestSeller: true },
     { name: "Pleated Midi Skirt", cat: "Women", sub: "Dresses", price: 520, stock: 24, season: "spring", images: [photo("photo-1583496661160-fb5886a0aaaa")], description: "A versatile pleated skirt with movement and an elegant drape.", isNewArrival: true },
 
     { name: "Kids Graphic T-Shirt Set", cat: "Kids", sub: "T-Shirts", price: 280, stock: 50, season: "all", images: [photo("photo-1519238263530-99bdd11df2ea")], description: "Soft, playful cotton essentials made for little adventures.", isBestSeller: true },
@@ -185,7 +184,6 @@ async function seed() {
     { name: "Kids Winter Jacket", cat: "Kids", sub: "Jackets", price: 580, stock: 26, season: "winter", images: [photo("photo-1519689680058-324335c77eba")], description: "A warm, lightweight outer layer for chilly-day exploring.", isNewArrival: true },
 
     { name: "Leather Handbag", cat: "Accessories", sub: "Bags", price: 890, stock: 15, season: "all", images: [photo("photo-1584917865442-de89df76afd3")], description: "A structured everyday bag with a clean shape and thoughtful space.", isBestSeller: true },
-    { name: "Classic Leather Belt", cat: "Accessories", sub: "Belts", price: 260, stock: 45, season: "all", images: [photo("photo-1624222247344-550fb8d03b78")], description: "A simple leather belt that brings the whole look together.", isNewArrival: true },
     { name: "Wool Winter Scarf", cat: "Accessories", sub: "Scarves", price: 220, stock: 38, season: "winter", images: [photo("photo-1601924994987-69e26d50dc26")], description: "A soft, warm scarf in an easy-to-style seasonal shade.", isBestSeller: true },
     { name: "Classic Sunglasses", cat: "Accessories", sub: "Sunglasses", price: 390, stock: 32, season: "summer", images: [photo("photo-1511499767150-a48a237f0083")], description: "A refined everyday frame with a timeless profile.", isNewArrival: true },
   ];
