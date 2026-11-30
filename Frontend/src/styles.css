@@ -742,3 +742,8 @@ body {
 @media (max-width: 700px) {
   .page-header::after { background: var(--primary); }
 }
+
+/* mobile safety: never allow sideways scroll, make media fluid */
+html,body{max-width:100%;overflow-x:clip}
+img,video,canvas,svg{max-width:100%;height:auto}
+table{max-width:100%}
