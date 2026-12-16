@@ -37,7 +37,9 @@ testem.log
 **/__screenshots__/
 
 # Environment
-**/environment/
+# The Angular environment files hold no secrets (only API and support URLs),
+# and the app does not compile without them, so they are committed.
+!src/environment/
 
 # OS
 .DS_Store
